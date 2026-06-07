@@ -1,0 +1,6 @@
+Task,Start Time,Finish Time,Deadline
+Backend API,0,3,10
+Frontend UI,3,5,8
+Database Setup,5,7,6
+Testing,7,10,12
+Deployment,10,12,15

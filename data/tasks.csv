@@ -1,0 +1,6 @@
+Task,Priority,Deadline,ExecutionTime,Profit
+Backend API,5,10,3,100
+Frontend UI,4,8,2,80
+Database Setup,3,6,2,70
+Testing,2,12,3,60
+Deployment,1,15,2,50
